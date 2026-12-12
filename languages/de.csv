@@ -1,0 +1,21 @@
+original,translated,file,hash
+Do you really want to clone this element?,Möchten Sie dieses Element wirklich duplizieren?,site/modules/RockPageBuilder/Block.php,5ca884ec5aec2346028a27f3ea98bd27
+Do you really want to convert this block into a widget?,Möchten Sie diesen Block wirklich in ein Widget umwandeln?,site/modules/RockPageBuilder/Block.php,344c5d8ad8b755c5c335b920f1d6f540
+Do you really want to delete this element?,Möchten Sie dieses Element wirklich löschen?,site/modules/RockPageBuilder/Block.php,899c6864812c311f04d11159b8598f4f
+"Please save the page, then you can come back here and edit block items.",Bitte speichern Sie die Seite. Danach können Sie hier die Einträge des Blocks bearbeiten.,site/modules/RockPageBuilder/Block.php,8b0bf65267f25b4251f17e3b5ace96d1
+edit in new window,in neuem Fenster bearbeiten,site/modules/RockPageBuilder/Block.php,142fb34d6a01c113687c00757e08edd9
+change fields,Felder ändern,site/modules/RockPageBuilder/Block.php,c445b057761aca306054892a629574e9
+edit,bearbeiten,site/modules/RockPageBuilder/Block.php,de95b43bceeb4b998aed4aed5cef1ae7
+Hide,Ausblenden,site/modules/RockPageBuilder/Block.php,62a5e490880a92eef74f167d9dc6dca0
+Unhide,Einblenden,site/modules/RockPageBuilder/Block.php,c41263e9868393a11717a8fd89de95f8
+Mark for deletion,Zum Löschen markieren,site/modules/RockPageBuilder/Block.php,b47d06a97aba1795a827b277ac466a82
+Undo deletion,Löschen rückgängig machen,site/modules/RockPageBuilder/Block.php,dd10c6ee31c034e4d041293ebe71a87e
+Add new content,Neuen Inhalt hinzufügen,site/modules/RockPageBuilder/FieldData.php,0f1776765c1025af9d0133215b697160
+Settings,Einstellungen,site/modules/RockPageBuilder/RockFields.module.php,f4f70727dc34561dfde1a3c529b6205c
+max_input_vars limit reached - some data might not have been saved,Grenze max_input_vars erreicht – möglicherweise wurden nicht alle Daten gespeichert,site/modules/RockPageBuilder/RockFields.module.php,6ef8d26fde0d37026296b9aff8718613
+Do you really want to clone this element?,Möchten Sie dieses Element wirklich duplizieren?,site/modules/RockPageBuilder/RockPageBuilder.module.php,5ca884ec5aec2346028a27f3ea98bd27
+Do you really want to delete this element?,Möchten Sie dieses Element wirklich löschen?,site/modules/RockPageBuilder/RockPageBuilder.module.php,899c6864812c311f04d11159b8598f4f
+ATTENTION,ACHTUNG,site/modules/RockPageBuilder/RockPageBuilder.module.php,097cc86b24ec939a19f8783e64fbb4ee
+You are currently editing a global widget that is added to multiple pages,"Sie bearbeiten gerade ein globales Widget, das auf mehreren Seiten eingebunden ist",site/modules/RockPageBuilder/RockPageBuilder.module.php,d336721017a96613594ec37540de6dd3
+All changes that you apply to this widget will be visible on all pages,Alle Änderungen an diesem Widget sind auf allen Seiten sichtbar,site/modules/RockPageBuilder/RockPageBuilder.module.php,61cdd29df658dac8da87d7370b7ea7d1
+Manage widgets,Widgets verwalten,site/modules/RockPageBuilder/Widget.php,91287eec81e365d9a2d6364995ff0f6c
